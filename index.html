@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="de" data-kern-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+
+    <title>Komponenten – Meine Anwendung</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@kern-ux/native@2.8.1/dist/kern.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@kern-ux/native@2.8.1/dist/fonts/fira-sans.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="site-header">
+    <div class="header-brand">
+        <h3>Meine Anwendung</h3>
+        <span class="kern-text">Dokumentation</span>
+    </div>
+
+    <div class="header-actions">
+        <a href="/login" class="header-button" aria-label="Einloggen">
+            <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+            >
+                <path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/>
+                <polyline points="10 17 15 12 10 7"/>
+                <line x1="15" y1="12" x2="3" y2="12"/>
+            </svg>
+            <span class="button-label">Einloggen</span>
+        </a>
+
+        <button id="theme-toggle" class="header-button" type="button" aria-label="Toggle theme" aria-pressed="false">
+            <span class="kern-icon kern-icon--light-mode" aria-hidden="false" aria-label="Dark Mode"></span>
+        </button>
+    </div>
+</header>
+
+<div class="page-content">
+    <div class="layout">
+        <nav class="site-nav" aria-label="Seitennavigation">
+            <ul class="nav-list">
+                <li>
+                    <a href="#uebersicht" class="kern-link nav-link" aria-current="page">
+                        Übersicht
+                    </a>
+                </li>
+
+                <li>
+                    <details class="nav-group" name="navbar">
+                        <summary class="nav-group__header">
+                            <a href="#" class="kern-link nav-link">Bedienelemente</a>
+                        </summary>
+                        <ul class="nav-sublist">
+                            <li>
+                                <a href="#buttons" class="kern-link nav-link">
+                                    Buttons
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#formulare" class="kern-link nav-link">
+                                    Formulare
+                                </a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+                <li>
+                    <details class="nav-group" name="navbar">
+                        <summary class="nav-group__header">
+                            <a href="#" class="kern-link nav-link">Weitere Elemente</a>
+                        </summary>
+                        <ul class="nav-sublist">
+                            <li>
+                                <a href="#details" class="kern-link nav-link">
+                                    Details
+                                </a>
+                            </li>
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </nav>
+
+        <main id="main">
+            <section id="uebersicht">
+                <h1 class="kern-heading-large">Komponenten</h1>
+                <p class="kern-text">
+                    Wiederverwendbare Komponenten für digitale Anwendungen.
+                </p>
+            </section>
+
+            <section id="buttons">
+                <h2 class="kern-heading-medium">Buttons</h2>
+                <p class="kern-text">
+                    Aktionen und Interaktionen auslösen.
+                </p>
+                <a href="/komponenten/buttons" class="kern-link">
+                    Mehr über Buttons erfahren
+                </a>
+            </section>
+
+            <section id="formulare">
+                <h2 class="kern-heading-medium">Formulare</h2>
+                <p class="kern-text">
+                    Formularelemente für die Dateneingabe.
+                </p>
+                <a href="/komponenten/formulare" class="kern-link">
+                    Mehr über Formulare erfahren
+                </a>
+            </section>
+
+            <section id="navigation">
+                <h2 class="kern-heading-medium">Navigation</h2>
+                <p class="kern-text">
+                    Orientierung innerhalb der Anwendung.
+                </p>
+            </section>
+            <section id="details">
+                <h2 class="kern-heading-medium">Details</h2>
+                <div class="kern-details-group">
+                    <details class="kern-details">
+                        <summary class="kern-details__header">
+                            <span class="kern-title kern-title--small">Details zur Einreichungsfrist</span>
+                        </summary>
+                        <div class="kern-details__body">
+                            <p class="kern-body">Sie können Ihren Antrag bis zum angegebenen Stichtag einreichen.</p>
+                        </div>
+                    </details>
+                    <details class="kern-details">
+                        <summary class="kern-details__header">
+                            <span class="kern-title kern-title--small">Benötigte Unterlagen für den Antrag</span>
+                        </summary>
+                        <div class="kern-details__body">
+                            <p class="kern-body">Halten Sie die erforderlichen Nachweise für Ihren Antrag bereit.</p>
+                        </div>
+                    </details>
+                    <details class="kern-details">
+                        <summary class="kern-details__header">
+                            <span class="kern-title kern-title--small">Informationen zur Bearbeitungsdauer</span>
+                        </summary>
+                        <div class="kern-details__body">
+                            <p class="kern-body">Nach Eingang aller Unterlagen beginnt die Bearbeitung Ihres Antrags.</p>
+                        </div>
+                    </details>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="site-footer">
+        <a href="/impressum" class="kern-link">Impressum</a>
+        <a href="/datenschutz" class="kern-link">Datenschutz</a>
+    </footer>
+</div>
+
+<script src="navigation.js"></script>
+<script src="theme.js"></script>
+</body>
+</html>
