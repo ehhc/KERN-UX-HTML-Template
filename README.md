@@ -2,7 +2,7 @@
 Einfaches Webseiten-Template, welches das [KERN-UX](https://www.kern-ux.de/)-CSS-Framework verwendet.
 
 Auf der Webseite des KERN-UX-Projekts findet sich gerade kein Template oder Skeleton, mit dem man einfach starten kann; das hier ist ein erster Versuch, ein solches Template bereitzustellen.
-Dieses Repo wurde Mitte Dezember 2026 erstellt und muss aktualisiert werdne, wenn das KERN-Team weitere Komponenten, wie eine Navbar oder ähnliches bereitstellen, die dann direkt genutzt werden können.
+Dieses Repo wurde Mitte Dezember 2026 erstellt und muss aktualisiert werden, wenn das KERN-Team weitere Komponenten, wie eine Navbar oder ähnliches bereitstellen, die dann direkt genutzt werden können.
 
 ## Inhalte
 Grundsätzlich wird eine Webseite erstellt, die wie folgt aussieht:
